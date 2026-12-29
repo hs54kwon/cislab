@@ -4,7 +4,8 @@ gem 'jekyll'
 
 # Core plugins that directly affect site building
 group :jekyll_plugins do
-    gem 'jekyll-3rd-party-libraries'
+    # Vendored copy that allows css_parser 3.x; see _gems/jekyll-3rd-party-libraries/README.md
+    gem 'jekyll-3rd-party-libraries', :path => '_gems/jekyll-3rd-party-libraries'
     gem 'jekyll-archives-v2'
     gem 'jekyll-cache-bust'
     gem 'jekyll-email-protect'
@@ -30,7 +31,7 @@ end
 
 # Gems for development or external data fetching (outside :jekyll_plugins)
 group :other_plugins do
-    gem 'css_parser'
+    gem 'css_parser', '>= 3.0'   # GHSA-9pmc-p236-855h
     gem 'observer'       # used by jekyll-scholar
     gem 'ostruct'        # used by jekyll-twitter-plugin
     # gem 'terser'         # used by jekyll-terser
@@ -49,7 +50,9 @@ group :al_folio_plugins do
     gem 'al_cookie', '= 1.0.1'
 
     gem 'al_analytics', '= 1.0.2'
-    gem 'al_citations', '= 1.0.1'
+    # The 1.0.1 release on rubygems caps activesupport < 8.0; this upstream
+    # commit allows < 9.0. Go back to a plain version pin after the next release.
+    gem 'al_citations', '= 1.0.1', :git => 'https://github.com/al-org-dev/al-citations.git', :ref => 'b55297f8613d550f4d54c59e11c7c8899d34376d'
     gem 'al_ext_posts', '= 1.0.3'
     gem 'al_img_tools', '= 1.0.3'
     gem 'al_search', '= 1.0.3'
