@@ -32,9 +32,16 @@ phd:
     topic: Software supply chain, package attestation
     # TODO: add year (entry year), email
 
-ms: []
-  # No M.S.-track students at the moment. Delete the empty brackets above when
-  # the first one joins.
+ms:
+  # 학부연구생으로 있다가 석사과정으로 이어서 진학한 학생들입니다.
+  - name: Sangkyoung Park        # 박상경
+    image: PSK.jpeg
+    role: M.S. Student
+    email: bsk021001@inha.edu
+    topic: Software supply chain, package attestation
+
+  - name: Nahyun Jeon            # 전나현
+    role: M.S. Student
 
 undergrad:
   # 영문 표기 상태
@@ -46,42 +53,23 @@ undergrad:
   # topic(관심 분야)은 비워뒀습니다. 학생들이 직접 PR로 채우게 하세요.
   # 방법은 README의 "구성원 추가" 항목에 있습니다. name 외에는 전부 선택이고,
   # 값이 없는 줄은 지우면 됩니다.
-  - name: Sangkyoung Park
-    image: PSK.jpeg
-    role: Undergraduate Student
-    email: bsk021001@inha.edu
-    topic: Software supply chain, package attestation
-    # TODO: add year, email
-
-  - name: Nahyun Jeon            # 전나현
-    role: Undergraduate Student
-
   - name: Subeom Cho             # 조수범
-    role: Undergraduate Student
-
-  - name: Juhyeok Choi           # 최주혁
-    role: Undergraduate Student
-    
-  - name: Yunseo Park            # 박윤서
-    image: PYS.jpg
     role: Undergraduate Student
 
   - name: Hoyoung Jung           # 정호영
     image: JHY.jpg
     role: Undergraduate Student
 
-  - name: Sihun Jung             # 정시훈
-    role: Undergraduate Student
-
-  - name: Chanhwi Kang           # 강찬휘
-    image: KCW.jpg
-    role: Undergraduate Student
-    email: lonomg0@gmail.com
-    
   - name: Daeseong Jang          # 장대성
     image: JDS.jpg
     role: Undergraduate Student
     email: daesungbears@naver.com
+
+  - name: Subin Jung             # 정수빈 (영문 표기 미확인)
+    role: Undergraduate Student
+
+  - name: Yuchan Jung            # 정유찬 (영문 표기 미확인)
+    role: Undergraduate Student
 
   # 학생이 추가되면 아래를 복사하세요. 없는 항목은 줄을 지우면 됩니다.
   # - name: 이름
@@ -98,3 +86,16 @@ alumni:
   # - name: 이름
   #   degree: M.S. 2025
   #   now: Samsung Research
+  #
+  # 학부연구생으로 있다가 나간 학생은 degree 자리에 역할만 적습니다.
+  - name: Yunseo Park            # 박윤서
+    degree: Undergraduate Researcher
+
+  - name: Chanhwi Kang           # 강찬휘
+    degree: Undergraduate Researcher
+
+  - name: Sihun Jung             # 정시훈
+    degree: Undergraduate Researcher
+
+  - name: Juhyeok Choi           # 최주혁
+    degree: Undergraduate Researcher
